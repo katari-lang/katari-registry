@@ -794,3 +794,8 @@ katari_compiler = "0.1.7"
 name = "snapshot-2026-11-30-a8278014"
 cut_time = "2026-11-30T18:33:26Z"
 katari_compiler = "0.1.7"
+
+[[snapshots]]
+name = "snapshot-2026-12-02-a8278014"
+cut_time = "2026-12-02T01:25:58Z"
+katari_compiler = "0.1.7"
